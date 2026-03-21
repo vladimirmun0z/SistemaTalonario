@@ -1,7 +1,8 @@
-package SistemaTalonarioServices; 
+package SistemaTalonario.Services; 
 
 import java.util.List;
-import SistemaTalonarioModel.Talonario; 
+
+import SistemaTalonario.Model.Talonario; 
 
 public interface ITalonarioService {
     
@@ -11,7 +12,7 @@ public interface ITalonarioService {
     
     public List<Talonario> recuperarTalonarios();
     
-    public Talonario modificar(Talonario talonario);
+    public boolean modificar(Talonario talonario);
     
     public boolean eliminar(Talonario talonario);
 }

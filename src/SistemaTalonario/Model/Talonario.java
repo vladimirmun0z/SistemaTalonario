@@ -1,4 +1,4 @@
-package SistemaTalonarioModel; // Coincide con tu carpeta SistemaTalonarioModel
+package SistemaTalonario.Model; 
 
 public class Talonario {
 	
@@ -6,15 +6,17 @@ public class Talonario {
     private String carnet;
     private String descripcion;
     private String fecha;
+    private String estado; 
 
     public Talonario() {
     }
 
-    public Talonario(int id, String carnet, String descripcion, String fecha) {
+    public Talonario(int id, String carnet, String descripcion, String fecha, String estado) {
         this.id = id;
         this.carnet = carnet;
         this.descripcion = descripcion;
         this.fecha = fecha;
+        this.estado = estado;
     }
 
     // Getters y Setters
@@ -49,5 +51,13 @@ public class Talonario {
 
     public void setFecha(String fecha) {
         this.fecha = fecha;
+    }
+    
+    public String getEstado() {
+        return estado;
+    }
+
+    public void setEstado(String estado) {
+        this.estado = estado;
     }
 }
